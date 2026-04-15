@@ -1,0 +1,15 @@
+{
+  "title": "UNTITLED LOGICOMA TRIBUTE",
+  "group": "YOUR GROUP",
+  "bpm": 138,
+  "resolution": [1920, 1080],
+  "fullscreen": false,
+  "music": null,
+  "scenes": [
+    { "time": 0.0,  "shader": "scenes/01_lattice.glsl",  "label": "LATTICE" },
+    { "time": 10.0, "shader": "scenes/02_tunnel.glsl",   "label": "TUNNEL" },
+    { "time": 20.0, "shader": "scenes/03_nebula.glsl",   "label": "NEBULA" },
+    { "time": 32.0, "shader": "scenes/01_lattice.glsl",  "label": "LATTICE REPRISE" }
+  ],
+  "end": 40.0
+}
